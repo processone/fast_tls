@@ -1,3 +1,7 @@
+# Version 1.1.27
+
+* Fix issue with ssl context cache that could lead to use of stale certificates
+
 # Version 1.1.26
 
 * Updating p1_utils to version 1.0.29.
